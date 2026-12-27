@@ -1,5 +1,4 @@
 
-
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -16,7 +15,6 @@
 
 <body>
 
-    <!-- Фоновый декор -->
     <div class="background-grid"></div>
     <div class="background-glow"></div>
 
@@ -42,20 +40,17 @@
 
     </header>
 
-
     <main>
 
-        <!-- Главный экран -->
+        <!-- Главный экран с видео -->
         <section class="hero" id="home">
-            <div class="hero-video">
-    <iframe
-        src="https://www.youtube-nocookie.com/embed/W6sFtE74Wsw?autoplay=1&mute=1&controls=0&loop=1&playlist=W6sFtE74Wsw&playsinline=1&rel=0"
-        title="Proxy Archive background"
-        frameborder="0"
-        allow="autoplay; encrypted-media; picture-in-picture"
-        referrerpolicy="strict-origin-when-cross-origin">
-    </iframe>
-</div>
+
+            <video class="hero-video" autoplay muted loop playsinline preload="auto">
+                <source src="assets/video/intro.mp4" type="video/mp4">
+                Ваш браузер не поддерживает видео.
+            </video>
+
+            <div class="hero-overlay"></div>
 
             <div class="hero-content">
 
@@ -82,11 +77,11 @@
 
             </div>
 
+            <div class="hero-bottom-label">
+                PROXY ARCHIVE / ZZZ DATABASE
+            </div>
+
         </section>
-
-
-        <!-- Статистика -->
-
 
         <!-- Предстоящие баннеры -->
         <section class="section" id="upcoming">
@@ -108,7 +103,6 @@
 
         </section>
 
-
         <!-- Архив персонажей -->
         <section class="section" id="archive">
 
@@ -123,8 +117,6 @@
                 </span>
             </div>
 
-
-            <!-- Управление архивом -->
             <div class="archive-controls">
 
                 <input
@@ -148,8 +140,6 @@
 
             </div>
 
-
-            <!-- Карточки -->
             <div id="banner-container" class="character-grid">
                 <div class="loading-message">Загрузка архива...</div>
             </div>
@@ -159,7 +149,6 @@
             </div>
 
         </section>
-
 
         <!-- О проекте -->
         <section class="section about-section" id="about">
@@ -188,8 +177,6 @@
 
     </main>
 
-
-    <!-- Подвал -->
     <footer class="footer">
 
         <div class="footer-logo">PROXY ARCHIVE</div>
@@ -203,7 +190,6 @@
         </div>
 
     </footer>
-
 
     <script src="js/app.js"></script>
 
