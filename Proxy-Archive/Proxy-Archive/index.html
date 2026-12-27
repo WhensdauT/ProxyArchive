@@ -1,1 +1,225 @@
 
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#080d18">
+    <meta name="description" content="Proxy Archive — архив баннеров и реранов персонажей Zenless Zone Zero.">
+
+    <title>Proxy Archive | Zenless Zone Zero</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Фоновый декор -->
+    <div class="background-grid"></div>
+    <div class="background-glow"></div>
+
+    <!-- Шапка -->
+    <header class="header">
+
+        <a href="#" class="logo">
+            <span class="logo-icon">PA</span>
+            <span class="logo-text">PROXY ARCHIVE</span>
+        </a>
+
+        <nav class="navigation">
+            <a href="#home" class="nav-link active">Главная</a>
+            <a href="#archive" class="nav-link">Архив</a>
+            <a href="#upcoming" class="nav-link">Будущие баннеры</a>
+            <a href="#about" class="nav-link">О проекте</a>
+        </nav>
+
+        <div class="header-status">
+            <span class="status-dot"></span>
+            SYSTEM ONLINE
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- Главный экран -->
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <div class="hero-label">
+                    <span class="status-dot"></span>
+                    ZENLESS ZONE ZERO DATABASE
+                </div>
+
+                <h1>
+                    PROXY
+                    <span>ARCHIVE</span>
+                </h1>
+
+                <p class="hero-description">
+                    Неофициальный архив баннеров Zenless Zone Zero.
+                    Отслеживай историю появления агентов,
+                    их последние баннеры и возможные рераны.
+                </p>
+
+                <a href="#archive" class="primary-button">
+                    ОТКРЫТЬ АРХИВ
+                    <span>→</span>
+                </a>
+
+            </div>
+
+            <div class="hero-decoration">
+                <div class="decoration-circle"></div>
+                <div class="decoration-text">PROXY DATABASE / 001</div>
+            </div>
+
+        </section>
+
+
+        <!-- Статистика -->
+        <section class="statistics">
+
+            <div class="stat-card">
+                <span class="stat-label">АГЕНТЫ В АРХИВЕ</span>
+                <span class="stat-value" id="agent-count">—</span>
+            </div>
+
+            <div class="stat-card">
+                <span class="stat-label">ЗАПИСЕЙ О БАННЕРАХ</span>
+                <span class="stat-value" id="banner-count">—</span>
+            </div>
+
+            <div class="stat-card">
+                <span class="stat-label">СТАТУС СИСТЕМЫ</span>
+                <span class="stat-value online">ONLINE</span>
+            </div>
+
+        </section>
+
+
+        <!-- Предстоящие баннеры -->
+        <section class="section" id="upcoming">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-index">01 / FORECAST</span>
+                    <h2>Будущие баннеры</h2>
+                </div>
+
+                <span class="section-description">
+                    ОЖИДАЕМЫЕ ПОЯВЛЕНИЯ
+                </span>
+            </div>
+
+            <div id="upcoming-container" class="upcoming-grid">
+                <div class="loading-message">Загрузка данных...</div>
+            </div>
+
+        </section>
+
+
+        <!-- Архив персонажей -->
+        <section class="section" id="archive">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-index">02 / DATABASE</span>
+                    <h2>Архив агентов</h2>
+                </div>
+
+                <span class="section-description">
+                    ПОЛНАЯ ИСТОРИЯ БАННЕРОВ
+                </span>
+            </div>
+
+
+            <!-- Управление архивом -->
+            <div class="archive-controls">
+
+                <input
+                    type="text"
+                    id="search-input"
+                    placeholder="Поиск агента..."
+                    autocomplete="off"
+                >
+
+                <select id="filter-select">
+                    <option value="all">Все агенты</option>
+                    <option value="debut">Только дебюты</option>
+                    <option value="rerun">Только рераны</option>
+                </select>
+
+                <select id="sort-select">
+                    <option value="newest">По новизне</option>
+                    <option value="days">По дням без баннера</option>
+                    <option value="name">По имени (А-Я)</option>
+                </select>
+
+            </div>
+
+
+            <!-- Карточки -->
+            <div id="banner-container" class="character-grid">
+                <div class="loading-message">Загрузка архива...</div>
+            </div>
+
+            <div id="empty-message" class="empty-message" hidden>
+                Ничего не найдено.
+            </div>
+
+        </section>
+
+
+        <!-- О проекте -->
+        <section class="section about-section" id="about">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-index">03 / INFORMATION</span>
+                    <h2>О проекте</h2>
+                </div>
+            </div>
+
+            <div class="about-content">
+                <p>
+                    Proxy Archive — фанатский проект, созданный
+                    для отслеживания истории баннеров и реранов
+                    персонажей Zenless Zone Zero.
+                </p>
+
+                <p>
+                    Проект не связан с HoYoverse и предназначен
+                    исключительно для информационных целей.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Подвал -->
+    <footer class="footer">
+
+        <div class="footer-logo">PROXY ARCHIVE</div>
+
+        <div class="footer-description">
+            UNOFFICIAL ZENLESS ZONE ZERO FAN PROJECT
+        </div>
+
+        <div class="footer-copyright">
+            Created by WhensdauT
+        </div>
+
+    </footer>
+
+
+    <script src="js/app.js"></script>
+
+</body>
+</html>
